@@ -18,6 +18,11 @@ from connectors.whatsapp_baileys import baileys_client
 from storage.db import init_db, AsyncSessionLocal
 from tools.registry import tool_registry
 from tools.google_calendar import calendar_list, calendar_create
+from tools.rag_tools import rag_retrieve, rag_ingest
+
+# Import API routers
+from api import agents, clients, documents, stats, conversations
+from fastapi.middleware.cors import CORSMiddleware
 
 
 # Global system prompt
@@ -51,7 +56,14 @@ async def lifespan(app: FastAPI):
     tool_registry.register("calendar.list", calendar_list)
     tool_registry.register("calendar.create", calendar_create)
     tool_registry.register("output.audio", output_audio)
+    tool_registry.register("rag.retrieve", rag_retrieve)
+    tool_registry.register("rag.ingest", rag_ingest)
     log.info("Tools registered successfully")
+
+    # Create upload directory
+    import os
+    os.makedirs(settings.upload_dir, exist_ok=True)
+    log.info(f"Upload directory ready: {settings.upload_dir}")
 
     log.info(f"Server ready on port {settings.port}")
     log.info(f"Webhook path: {settings.baileys_webhook_path}")
@@ -64,11 +76,27 @@ async def lifespan(app: FastAPI):
 
 # Create FastAPI app
 app = FastAPI(
-    title="WhatsApp Assistant",
-    description="WhatsApp bot with LLM, voice, and calendar integration",
-    version="1.0.0",
+    title="WhatsApp Multi-Agent Assistant",
+    description="Multi-agent platform with WhatsApp, RAG, OCR, and LLM integration",
+    version="2.0.0",
     lifespan=lifespan,
 )
+
+# Configure CORS for React UI
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5173", "http://localhost:3000"],  # React dev servers
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+# Include API routers
+app.include_router(agents.router)
+app.include_router(clients.router)
+app.include_router(documents.router)
+app.include_router(stats.router)
+app.include_router(conversations.router)
 
 
 # Request models

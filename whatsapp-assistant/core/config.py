@@ -58,6 +58,22 @@ class Settings(BaseSettings):
     audio_out_format: str = Field(default="ogg", alias="AUDIO_OUT_FORMAT")
     audio_bitrate: str = Field(default="32k", alias="AUDIO_BITRATE")
 
+    # RAG/Embeddings Configuration
+    embed_model: str = Field(default="nomic-embed-text", alias="EMBED_MODEL")
+    chunk_size: int = Field(default=1024, alias="CHUNK_SIZE")
+    chunk_overlap: int = Field(default=128, alias="CHUNK_OVERLAP")
+    max_context_docs: int = Field(default=6, alias="MAX_CONTEXT_DOCS")
+    vector_store: str = Field(default="sqlite", alias="VECTOR_STORE")
+
+    # OCR Configuration
+    ocr_engine: str = Field(default="paddleocr", alias="OCR_ENGINE")
+    paddle_langs: str = Field(default="es+en", alias="PADDLE_LANGS")
+    pdf_to_image_dpi: int = Field(default=300, alias="PDF_TO_IMAGE_DPI")
+
+    # File Upload
+    upload_dir: str = Field(default="./uploads", alias="UPLOAD_DIR")
+    max_file_size: int = Field(default=50 * 1024 * 1024, alias="MAX_FILE_SIZE")  # 50MB
+
     # System
     log_level: str = Field(default="INFO", alias="LOG_LEVEL")
     system_prompt_path: str = Field(default="prompts/system.md", alias="SYSTEM_PROMPT_PATH")
