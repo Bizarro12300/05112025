@@ -1,0 +1,81 @@
+{
+  "en": {
+    "strong": [
+      "need an app",
+      "need a tool",
+      "looking for an app",
+      "looking for a tool",
+      "wish there was",
+      "wish i had",
+      "doesn't exist",
+      "no app for",
+      "can't find",
+      "is there an app",
+      "anyone know an app",
+      "app that can",
+      "tool that can",
+      "would love an app",
+      "desperately need",
+      "really need"
+    ],
+    "medium": [
+      "want an app",
+      "need something",
+      "looking for something",
+      "hoping to find",
+      "trying to find",
+      "searching for",
+      "recommendations for",
+      "suggest an app",
+      "help me find",
+      "what app"
+    ],
+    "weak": [
+      "anyone use",
+      "what do you use",
+      "how do you",
+      "best app",
+      "good app",
+      "app recommendation"
+    ]
+  },
+  "es": {
+    "strong": [
+      "necesito una app",
+      "necesito una aplicación",
+      "busco una app",
+      "busco una aplicación",
+      "ojalá existiera",
+      "ojalá hubiera",
+      "no existe",
+      "no hay app",
+      "no encuentro",
+      "hay alguna app",
+      "alguien conoce una app",
+      "app que pueda",
+      "herramienta que pueda",
+      "me encantaría una app",
+      "necesito urgente"
+    ],
+    "medium": [
+      "quiero una app",
+      "necesito algo",
+      "busco algo",
+      "espero encontrar",
+      "tratando de encontrar",
+      "buscando",
+      "recomendaciones",
+      "sugerir una app",
+      "ayúdenme a encontrar",
+      "qué app"
+    ],
+    "weak": [
+      "alguien usa",
+      "qué usan",
+      "cómo hacen",
+      "mejor app",
+      "buena app",
+      "recomendación de app"
+    ]
+  }
+}

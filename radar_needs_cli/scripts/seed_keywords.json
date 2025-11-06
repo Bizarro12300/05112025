@@ -1,0 +1,82 @@
+{
+  "categories": {
+    "productivity": [
+      "habit tracker",
+      "task manager",
+      "to-do list",
+      "note taking",
+      "time tracking",
+      "pomodoro timer",
+      "focus app",
+      "productivity dashboard"
+    ],
+    "finance": [
+      "expense splitting",
+      "budget tracker",
+      "investment tracker",
+      "receipt scanner",
+      "subscription manager",
+      "bill reminder",
+      "cryptocurrency portfolio"
+    ],
+    "health": [
+      "workout tracker",
+      "meal planner",
+      "calorie counter",
+      "meditation app",
+      "sleep tracker",
+      "water reminder",
+      "fitness challenge"
+    ],
+    "education": [
+      "flashcard app",
+      "study planner",
+      "language learning",
+      "course organizer",
+      "research tool",
+      "citation manager"
+    ],
+    "ai_tools": [
+      "AI assistant",
+      "AI writing tool",
+      "AI productivity",
+      "AI code helper",
+      "AI research assistant",
+      "AI task automation"
+    ],
+    "developer_tools": [
+      "code snippet manager",
+      "API testing tool",
+      "database GUI",
+      "log analyzer",
+      "deployment tool",
+      "documentation generator"
+    ],
+    "social": [
+      "event planner",
+      "group chat",
+      "shared calendar",
+      "poll creator",
+      "anonymous feedback",
+      "community platform"
+    ],
+    "business": [
+      "CRM tool",
+      "invoice generator",
+      "project management",
+      "team collaboration",
+      "client portal",
+      "proposal software"
+    ]
+  },
+  "trending_2024": [
+    "AI habit coach",
+    "decentralized social network",
+    "local-first app",
+    "privacy-focused tool",
+    "sustainable living tracker",
+    "remote work organizer",
+    "side project manager",
+    "creator economy tool"
+  ]
+}

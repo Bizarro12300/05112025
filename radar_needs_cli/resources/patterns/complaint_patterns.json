@@ -1,0 +1,79 @@
+{
+  "en": {
+    "strong": [
+      "hate this app",
+      "terrible app",
+      "worst app",
+      "useless app",
+      "doesn't work",
+      "broken",
+      "buggy",
+      "frustrated",
+      "angry",
+      "disappointed",
+      "waste of time",
+      "waste of money",
+      "scam",
+      "avoid this"
+    ],
+    "medium": [
+      "not good",
+      "not working",
+      "issues with",
+      "problems with",
+      "annoying",
+      "confusing",
+      "complicated",
+      "slow",
+      "crashes",
+      "bugs",
+      "missing features",
+      "lacks"
+    ],
+    "weak": [
+      "could be better",
+      "needs improvement",
+      "would be nice if",
+      "wish it had",
+      "hope they add"
+    ]
+  },
+  "es": {
+    "strong": [
+      "odio esta app",
+      "pésima app",
+      "peor app",
+      "app inútil",
+      "no funciona",
+      "rota",
+      "llena de bugs",
+      "frustrado",
+      "enojado",
+      "decepcionado",
+      "pérdida de tiempo",
+      "pérdida de dinero",
+      "estafa",
+      "eviten esta"
+    ],
+    "medium": [
+      "no es buena",
+      "no funciona bien",
+      "problemas con",
+      "molesto",
+      "confuso",
+      "complicado",
+      "lento",
+      "se cierra",
+      "bugs",
+      "faltan funciones",
+      "le falta"
+    ],
+    "weak": [
+      "podría ser mejor",
+      "necesita mejorar",
+      "sería bueno si",
+      "ojalá tuviera",
+      "espero que agreguen"
+    ]
+  }
+}
